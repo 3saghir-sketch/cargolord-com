@@ -184,6 +184,29 @@ export const blogPosts: {
   image?: string
 }[] = [
   {
+    slug: 'shipping-dogs-to-pakistan',
+    title: 'Shipping Dogs to Pakistan: A Pet Shipping Guide',
+    date: '2026-12-04',
+    category: 'Pet Shipping',
+    excerpt: 'Sending your dog to Pakistan shouldn\'t feel like an impossible maze of red tape. As a PIA cargo agent, here is what you actually need to sort out before flight day, step by step.',
+    image: '/blog/shipping-dogs-pakistan.jpg',
+    content: `Sending your dog to Pakistan shouldn't feel like an impossible maze of red tape, whether you're travelling with a Greyhound or any other family dog. We know that every year — especially during the big autumn rush in October and November — a lot of people put off sending their dogs simply because the paperwork feels overwhelming.
+
+It really doesn't have to be complicated. As selected cargo agents for Pakistan International Airlines (PIA), Cargo Lord has been doing this for years, and we're here to walk you through it step by step.
+
+**What You Need to Sort Out Before Flight Day**
+
+- **Book Your Spot Early:** PIA is back flying directly from the UK — including three flights a week out of Birmingham on Tuesdays, Thursdays, and Saturdays. Because space is limited (especially in autumn), get in touch with us at least a few days before you want to fly so we can lock in your booking.
+- **Get the Right Crate:** Your dog needs an IATA-approved travel kennel. The golden rule is simple: your dog must have enough room to stand up naturally, turn around, and lie down comfortably.
+- **Paperwork & DEFRA Declarations:** Send us your dog's pet passport — we will pull the microchip number and up-to-date rabies vaccination details straight from there. Please keep in mind that you must arrange your own DEFRA export declarations and hand those over to us before we can process the shipment.
+- **Clearance NOCs:** You will also need to provide No Objection Certificates (NOCs) from both Pakistan International Airlines and Pakistan Customs. Don't skip these — we can't get your dog on the flight without them.
+- **Proper Labelling:** Putting the right stickers on the kennel (such as Live Animal labels and orientation arrows) is your responsibility as the sender, though if you don't have them, just ask — we're happy to provide them for you.
+
+**Ready to Book?**
+
+Don't let the paperwork stop you from getting your dog to Pakistan safely. Give Cargo Lord a call a few days ahead of your planned travel date, and let's get everything sorted smoothly.`,
+  },
+  {
     slug: 'how-to-send-cargo-to-pakistan-from-uk',
     title: 'How to Send Cargo to Pakistan from the UK: A Complete Step-by-Step Guide',
     date: '2026-11-19',
